@@ -169,8 +169,8 @@ const MENU = [
     price: 200,
     description: "Freshly blended ripe mango juice — thick, sweet and refreshing. Ask what's in season today.",
     note: "Made fresh to order",
-    image: "https://images.unsplash.com/photo-1600271886742-f049cd451bba?q=80&w=900&auto=format&fit=crop",
-    alt: "Tall glass of fresh mango juice with a straw",
+    image: "assets/images/mango-juice.jpg",
+    alt: "Glass of fresh mango juice topped with mango chunks and mint",
   },
   {
     id: "chapati",
