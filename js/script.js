@@ -199,8 +199,8 @@ const MENU = [
     price: 150,
     description: "Sweet, soft mitai — a coastal favourite that goes perfectly with a hot cup of chai.",
     note: "Per serving · Perfect with chai",
-    image: "https://images.unsplash.com/photo-1488477181946-6428a0291777?q=80&w=900&auto=format&fit=crop",
-    alt: "Sweet mitai dessert served fresh",
+    image: "assets/images/mitai.jpg",
+    alt: "Plate of golden coconut-coated mitai sweets",
   },
 ];
 
