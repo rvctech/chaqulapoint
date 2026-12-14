@@ -56,8 +56,9 @@ currently uses clearly-marked sample content for:
    Drop files into `assets/images/` and point the URLs at them.
 6. **Logo & brand colours** — the official logo (`assets/images/Logo.jpeg`,
    "Chaqula Point — Authentic African Kitchen") is applied in the header and
-   footer of every page and as the favicon. Brand colours on the site
-   (deep green, cream, warm orange) were matched to the logo.
+   footer of every page and as the favicon. The site colour theme is
+   turquoise (deep turquoise `#115e59`/`#042f2e`, accent `#128091`), matching
+   the teal tones in the logo; the cream behind the logo image is kept.
 7. **Social media links** — none were supplied, so none are shown yet.
 8. **Google Business Profile** (§8) — owner to claim/create and keep details
    consistent with the site.
