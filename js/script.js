@@ -34,8 +34,8 @@ const MENU = [
     badge: "Popular",
     description: "Fragrant spiced rice layered with tender chicken, served with kachumbari and a mild raita-style yoghurt.",
     note: "Available daily · Lunch favourite",
-    image: "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?q=80&w=900&auto=format&fit=crop",
-    alt: "Plate of chicken biryani with spiced rice",
+    image: "assets/images/biryani.jpg",
+    alt: "Platter of chicken biryani with spiced rice and chicken curry",
   },
   {
     id: "beef-pilau",
