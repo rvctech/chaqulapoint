@@ -147,10 +147,10 @@ const MENU = [
     category: "grill",
     price: 600,
     badge: "Popular",
-    description: "Char-grilled chicken tikka skewers (mishkaki style) in a smoky spice marinade, served with chips, tomato, onions and your choice of chapati.",
+    description: "Char-grilled chicken tikka in a smoky spice marinade, garnished with herbs and served with sauce, lemon and salad.",
     note: "From the grill · Allow 20 minutes",
-    image: "https://images.unsplash.com/photo-1603360946369-dc9bb6258143?q=80&w=900&auto=format&fit=crop",
-    alt: "Chicken tikka mishkaki skewers served with chips, tomato and onions",
+    image: "assets/images/chicken-tikka.jpg",
+    alt: "Grilled chicken tikka leg served with sauce, lemon and herbs",
   },
   {
     id: "passion-juice",
