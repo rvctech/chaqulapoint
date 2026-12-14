@@ -159,8 +159,8 @@ const MENU = [
     price: 200,
     description: "Freshly blended passion fruit juice, lightly sweetened — ask for no sugar if you prefer it pure.",
     note: "Made fresh to order",
-    image: "https://images.unsplash.com/photo-1577805947697-89e18249d767?q=80&w=900&auto=format&fit=crop",
-    alt: "Glass of fresh passion fruit juice",
+    image: "https://images.unsplash.com/photo-1613478223719-2ab802602423?q=80&w=900&auto=format&fit=crop",
+    alt: "Glass of fresh passion juice served with citrus fruit",
   },
   {
     id: "mango-juice",
@@ -169,8 +169,8 @@ const MENU = [
     price: 200,
     description: "Freshly blended ripe mango juice — thick, sweet and refreshing. Ask what's in season today.",
     note: "Made fresh to order",
-    image: "https://images.unsplash.com/photo-1553279768-865429fa0078?q=80&w=900&auto=format&fit=crop",
-    alt: "Ripe mangoes used for fresh mango juice",
+    image: "https://images.unsplash.com/photo-1600271886742-f049cd451bba?q=80&w=900&auto=format&fit=crop",
+    alt: "Tall glass of fresh mango juice with a straw",
   },
   {
     id: "chapati",
