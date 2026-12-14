@@ -159,8 +159,8 @@ const MENU = [
     price: 200,
     description: "Freshly blended passion fruit juice, lightly sweetened — ask for no sugar if you prefer it pure.",
     note: "Made fresh to order",
-    image: "https://images.unsplash.com/photo-1613478223719-2ab802602423?q=80&w=900&auto=format&fit=crop",
-    alt: "Glass of fresh passion juice served with citrus fruit",
+    image: "assets/images/passion-juice.jpg",
+    alt: "Glasses of fresh passion juice with straws and halved passion fruit",
   },
   {
     id: "mango-juice",
