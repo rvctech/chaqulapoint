@@ -179,8 +179,8 @@ const MENU = [
     price: 100,
     description: "Soft, flaky layered chapati made fresh through the day — perfect with maharagwe, nyama choma or pilau.",
     note: "Per piece · Fresh off the pan",
-    image: "https://images.unsplash.com/photo-1565557623262-b51c2513a641?q=80&w=900&auto=format&fit=crop",
-    alt: "Chapati flatbread served with a selection of dishes",
+    image: "assets/images/chapati.jpg",
+    alt: "Rolled soft layered chapati on a plate",
   },
   {
     id: "maragwe",
