@@ -55,8 +55,8 @@ const MENU = [
     badge: "Coastal special",
     description: "Crispy whole fried tilapia with ugali, sukuma wiki and a wedge of lemon — a true taste of the coast.",
     note: "Ask about today's catch",
-    image: "https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=900&auto=format&fit=crop",
-    alt: "Plated fried fish dish with vegetables",
+    image: "assets/images/fried-tilapia.jpg",
+    alt: "Fried tilapia served with ugali, sukuma wiki, sauce and lemon",
   },
   {
     id: "mixed-grill",
