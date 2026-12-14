@@ -44,8 +44,8 @@ const MENU = [
     price: 450,
     description: "Coastal-style beef pilau cooked with warm spices and onions, with a fresh kachumbari salad on the side.",
     note: "Available daily",
-    image: "https://images.unsplash.com/photo-1512058564366-18510be2db19?q=80&w=900&auto=format&fit=crop",
-    alt: "A plate of pilau rice with meat and vegetables",
+    image: "assets/images/pilau.jpg",
+    alt: "Plate of beef pilau rice with tomato, onions and sauce",
   },
   {
     id: "tilapia-ugali",
